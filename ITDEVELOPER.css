@@ -1,0 +1,17 @@
+
+.box
+{
+    background-color: rgb(219, 228, 58);
+    height:250px;
+}
+.grdient-bg
+{
+background: linear-gradient(to bottom right, rgb(213, 203, 110),rgb(209, 194, 59));
+
+}
+.img-last-1
+{
+    padding: 10px;
+    height: 280;
+    border-radius: 35px;
+}
